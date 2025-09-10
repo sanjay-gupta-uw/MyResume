@@ -1,0 +1,255 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{hyphenat}
+\usepackage{fontawesome}
+\input{glyphtounicode}
+
+%---------- FONT OPTIONS ----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+\vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{
+\item\small{
+{#1 \vspace{-2pt}}
+}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{-2pt}\item
+\begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+\textbf{#1} & #2 \\
+\textit{\small#3} & \textit{\small #4} \\
+\end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+\vspace{-2pt}\item
+\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+\textit{\small#1} & \textit{\small #2} \\
+\end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeEducationHeading}[5]{
+\vspace{-2pt}\item
+\begin{tabular*}{0.97\textwidth}[t]{p{0.7\textwidth}@{\extracolsep{\fill}}r}
+\textbf{#1} & #2 \\
+\textit{\small#3} & \textit{\small #4} \\
+\end{tabular*}\vspace{-5pt}
+\item \small{#5}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+\vspace{-2pt}\item
+\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+\small#1 & \textit{\small#2} \\
+\end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeOrganizationHeading}[4]{
+\vspace{-2pt}\item
+\begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+\textbf{#1} & \textit{\small #2} \\
+\textit{\small#3}
+\end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%% RESUME STARTS HERE %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%---------- HEADING ----------
+
+\begin{center}
+  \textbf{\Huge \scshape Sanjay Gupta} \\ \vspace{3pt}
+  \small
+  \faMobile \hspace{.5pt} \href{tel:2892216848}{289-221-6848}
+  $|$
+  \faAt \hspace{.5pt} \href{mailto:s347gupta@uwaterloo.ca}{s347gupta@uwaterloo.ca}
+  $|$
+  \faLinkedinSquare \hspace{.5pt} \href{https://www.linkedin.com/in/sanjay-gupta-96b186211/}{LinkedIn}
+  $|$
+  \faGithub \hspace{.5pt} \href{https://github.com/sanjay-gupta-uw}{GitHub}
+  $|$
+  \faGlobe \hspace{.5pt} \href{https://sanjay-gupta-web-portfolio.netlify.app/}{Portfolio}
+\end{center}
+
+%----------- EDUCATION -----------
+
+\section{Education}
+\vspace{3pt}
+\resumeSubHeadingListStart
+
+\resumeEducationHeading
+{University of Waterloo
+}{Waterloo, Canada}
+{Bachelor of Computer Science, Artificial Intelligence Specialization;   \textbf{GPA: 3.9}}{Sep 2020 \textbf{--} Aug 2025}
+{\textbf{Relavant Coursework}: Computer Graphics, Artificial Intelligence, Machine Learning, Computer Security and Privacy, Data Structures and Algorithms, Object Oriented Programming, Operating Systems, User Interfaces}
+
+\resumeSubHeadingListEnd
+
+%----------- SKILLS -----------
+
+\section{Skills}
+\vspace{2pt}
+\resumeSubHeadingListStart
+\small{\item{
+% • DevOps and Cloud Technologies:
+% • Development Tools and Platforms: Git, Linux, Gradle, Jira, IntelliJ IDEA
+\textbf{Languages:}{ C/C++, Python, Java, JavaScript, TypeScript, Kotlin, SQL, Assembly (ARM, MIPS), R, Bash, LaTeX} \\ \vspace{3pt}
+\textbf{Technologies:}{ Docker, AWS, Azure, Kubernetes, GitHub Workflows, Flask, Node.js, React.js, MySQL, Git, Redis} \\ \vspace{3pt}
+\textbf{Programming Libraries and Frameworks}: { OpenGL, UE5, PyTorch, TensorFlow, Keras, Blender, Gaea, Numpy, Sklearn, REST, Pandas, Matplotlib, Selenium, Robot Framework } \\ \vspace{3pt}
+}}
+\resumeSubHeadingListEnd
+
+%----------- EXPERIENCE -----------
+\section{Experience}
+\vspace{3pt}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Software Engineer}{Toronto, Canada}
+{Minebright Inc}{Sep 2023 \textbf{--} Dec 2023, Full-time}
+\resumeItemListStart
+\resumeItem{Leveraged extensive knowledge of linear algebra and Numpy to optimize a mining algorithm, reducing performance time from 35 minutes to 10 seconds.}
+\resumeItem{Integrated and deployed all products in Azure, replacing Docker images with Azure-based solutions – created images to export to Azure for deployment and scaling using Kubernetes.}
+\resumeItem{Reconfigured the database to interface with Azure cloud storage instead of local storage.}
+\resumeItem{Devised Github Workflows to interact with Azure to update environments.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Full Stack Engineer}{Vancouver, Canada}
+{CANImmunize}{May 2022 \textbf{--} Dec 2022, Full-time}
+\resumeItemListStart
+\resumeItem{Developed mobile version of main product (Clinic Flow) using React Native and AWS Lambda -- integrated with the main product to allow users to access their data on the go.}
+\resumeItem{Created webpages using React, leveraging Redis and PostgreSQL to determine and display desirable bookings at runtime.}
+% \resumeItem{Fixed front and back-end bugs in an agile development environment.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Quality Assurance}{Toronto, Canada}
+{Royal Bank of Canada}{Sep 2021 \textbf{--} Dec 2021, Full-time}
+\resumeItemListStart
+\resumeItem{Created Python scripts to manipulate and display data in Excel using Pandas and Openpyxl.}
+\resumeItem{Developed test cases in Robot Framework using the Selenium library to simulate browser interactions.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%----------- PROJECTS -----------
+
+\section{Projects}
+\vspace{3pt}
+\resumeSubHeadingListStart
+\resumeProjectHeading
+{\textbf{Graphics Engine}}{Jun 2024 -- Present}% $|$ \emph{\href{https://github.com/arasgungore/filters-and-fractals}{\color{blue}GitHub}}}{}
+\resumeItemListStart
+\resumeItem{Explicitly rendered an animation sequence using OpenGL with assets modeled in Blender, and recreated a scene from \textit{One Piece} featuring procedural generation of water, toon-shading, fog, and particle systems.}
+\resumeItem{Utilized object-oriented programming and data structures to develop an efficient particle system with billboarding and a spline class for object movement, and implemented a hardware-accelerated ray tracer using BSP trees and hierarchical bounding volumes.}
+\resumeItem{Performed extensive research on related nomenclature for simulating deep-water ocean surfaces, and successfully applied related papers to generate a realistic surface through the use of Gerstner waves and FFT.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Plant Functional Trait Predictor}}{July 2024 -- August 2024} % $|$ \emph{\href{https://github.com/arasgungore/CMPE250-projects}{\color{blue}GitHub}}}{}
+\resumeItemListStart
+\resumeItem{Developed a model for predicting plant functional traits using CNNs to extract image features from the iNaturalist database and ancillary data from the TRY Plant Trait Database.}
+\resumeItem{Implemented XGBoost models to predict real trait values, exploring frameworks such as PyTorch and TensorFlow}
+\resumeItem{Enhanced model generalizability by applying techniques like noise augmentation and random image flipping.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%----------- CERTIFICATES -----------
+
+% \section{Certificates}
+% \resumeSubHeadingListStart
+
+% \resumeOrganizationHeading
+% {Procter \& Gamble VIA Certificate Program}{Feb 2022}{Project Management and Personal Productivity}
+
+% \resumeSubHeadingListEnd
+
+%----------- ORGANIZATIONS -----------
+
+% \section{Organizations}
+% \resumeSubHeadingListStart
+
+% \resumeOrganizationHeading
+% {Institute of Electrical and Electronics Engineers (IEEE)}{Feb 2022 -- Present}{Student Member}
+
+% \resumeSubHeadingListEnd
+
+%----------- HOBBIES -----------
+
+\section{Hobbies}
+\resumeSubHeadingListStart
+\small{\item{CGI/Visual Effects, Animation}, Soccer (Intramural Champions 2020), Hiking (Mt. Kilimanjaro), Tenor Saxphone (invited to perform at Carnegie Hall)}
+\resumeSubHeadingListEnd
+
+%----------- REFERENCES -----------
+
+% \section{References}
+% \vspace{2pt}
+% \resumeSubHeadingListStart
+% \item{References available upon request.}
+% \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
